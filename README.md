@@ -1,2 +1,2 @@
 # Quant
-Quant: Factor, Asset Allocation, Risk Management, Regime, LLM-based report analysis
+Quant: Factor Analysis, Asset Allocation, Risk Management, Regime, LLM-based Report Analysis
